@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-29T23:38:04.532Z",
+  "fetchedAt": "2026-12-30T06:26:20.414Z",
   "league": "Conquerors of Wraeclast",
   "realm": "poe2",
   "unit": "exalted",
   "prices": {
     "divine": {
-      "ex": 393.62,
+      "ex": 378.55,
       "source": "Leagues.DivinePrice"
     },
     "exalt": {
@@ -13,59 +13,59 @@
       "source": "Exalted Orb"
     },
     "greaterExalt": {
-      "ex": 6.42,
+      "ex": 5.6,
       "source": "Greater Exalted Orb"
     },
     "regal": {
-      "ex": 1.08,
+      "ex": 0.85,
       "source": "Regal Orb"
     },
     "chaos": {
-      "ex": 28.61,
+      "ex": 28,
       "source": "Chaos Orb"
     },
     "annul": {
-      "ex": 216.69,
+      "ex": 203.19,
       "source": "Orb of Annulment"
     },
     "fracturing": {
-      "ex": 1528.49,
+      "ex": 1406.7,
       "source": "Fracturing Orb"
     },
     "artificer": {
-      "ex": 1.37,
+      "ex": 1.04,
       "source": "Artificer's Orb"
     },
     "putrefaction": {
-      "ex": 10.74,
+      "ex": 9.69,
       "source": "Omen of Putrefaction"
     },
     "echoes": {
-      "ex": 1038.17,
+      "ex": 1042.97,
       "source": "Omen of Abyssal Echoes"
     },
     "necromancy": {
-      "ex": 108.61,
+      "ex": 110.46,
       "source": "Omen of Sinistral Necromancy / Omen of Dextral Necromancy"
     },
     "light": {
-      "ex": 7591.33,
+      "ex": 8351.81,
       "source": "Omen of Light"
     },
     "dirExalt": {
-      "ex": 18.68,
+      "ex": 16.92,
       "source": "Omen of Sinistral Exaltation / Omen of Dextral Exaltation"
     },
     "whittling": {
-      "ex": 2251.3,
+      "ex": 2415.12,
       "source": "Omen of Whittling"
     },
     "rib": {
-      "ex": 6.27,
+      "ex": 5.38,
       "source": "Preserved Rib"
     },
     "boneJewel": {
-      "ex": 35.63,
+      "ex": 30.86,
       "source": "Preserved Collarbone"
     }
   },
